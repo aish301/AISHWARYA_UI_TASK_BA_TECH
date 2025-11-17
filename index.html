@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aishwarya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="hero-section">
+        <header class="header">
+            <div class="container" style="position:relative;">
+                <div class="brand">
+                    <img src="ZenTrox_Logo.svg" alt="ZenTrox Logo" class="logo-img" />
+                </div>
+
+                <nav aria-label="Main navigation">
+                    <ul class="header-list">
+                        <li tabindex="0">About Us</li>
+                        <li tabindex="0">Services</li>
+                        <li tabindex="0">Contact</li>
+                    </ul>
+                </nav>
+
+                <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu"
+                    aria-label="Open navigation">
+                    <span class="hamburger" aria-hidden="true"></span>
+                </button>
+
+                <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+                    <ul>
+                        <li>About Us</li>
+                        <li>Services</li>
+                        <li>Contact</li>
+                    </ul>
+                </div>
+            </div>
+        </header>
+
+        <div style="padding-top: 2rem;">
+            <h1 class="hero-main-txt">Empowering Businesses with Innovative Solutions</h1>
+            <h4 class="hero-second-txt">We provide cutting-edge technology and expert consulting to help your business
+                thrive in the digital age.
+            </h4>
+            <div class="hero-btn-align">
+                <button class="hero-btn">Get Started</button>
+            </div>
+        </div>
+
+    </div>
+
+    <div>
+        <h2 class="services">Our Services</h2>
+
+        <div class="product-sec">
+            <div class="produt-box">
+                <img src="web_development.svg" alt="web_development" class="product-img">
+                <p class="img-text-header">Web Development</p>
+                <p class="img-descrp">Crafting responsive and user-friendly websites tailored to your business needs.
+                </p>
+            </div>
+
+            <div class="produt-box">
+                <img src="mobile_development.svg" alt="mobile_development" class="product-img">
+                <p class="img-text-header">Mobile Development</p>
+                <p class="img-descrp">Building native and cross-platform mobile applications for iOS and Android.</p>
+            </div>
+
+            <div class="produt-box">
+                <img src="cloud.svg" alt="Cloud_Solutions" class="product-img">
+                <p class="img-text-header">Cloud Solutions</p>
+                <p class="img-descrp">Migrating and managing your infrastructure on leading cloud platforms.</p>
+            </div>
+
+            <div class="produt-box">
+                <img src="it_consultancy.svg" alt="it_consultancy" class="product-img">
+                <p class="img-text-header">IT Consulting</p>
+                <p class="img-descrp">Providing expert guidance on IT strategy, infrastructure, and security.</p>
+            </div>
+        </div>
+    </div>
+
+    <div>
+        <h2 style="text-align: center;">Contact Us</h2>
+
+        <form action="#post" class="form-container">
+            <div class="form-box">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" name="name" id="name" placeholder="Enter Your Name" class="form-input-box">
+            </div>
+
+            <div class="form-box">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" name="email" id="email" placeholder="Enter Your Email Id" class="form-input-box">
+            </div>
+
+            <div class="form-box">
+                <label for="message" class="form-label">Message</label>
+                <textarea name="message" id="message" class="message-box"></textarea>
+            </div>
+
+            <div>
+                <button type="submit" class="submit-btn">Submit</button>
+            </div>
+        </form>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+
+            <div class="footer-socials">
+                <a href="#">
+                    <div class="icon">
+                        <svg fill="currentColor" width="24" height="24" viewBox="0 0 24 24">
+                            <path
+                                d="M18.146 2H21.5l-4.91 5.614L23 22h-5.873l-4.066-6.827L8.1 22H3l5.318-6.112L1 2h6.066l3.74 6.292L18.146 2zm-2.088 17.782h1.249L7.4 4.104H6.074l10 15.678z" />
+                        </svg>
+                    </div>
+                </a>
+
+
+                <a href="#">
+                    <div class="icon">
+                        <svg fill="currentColor" height="24" width="24" viewBox="0 0 256 256">
+                            <path
+                                d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,191.63V152h24a8,8,0,0,0,0-16H136V112a16,16,0,0,1,16-16h16a8,8,0,0,0,0-16H152a32,32,0,0,0-32,32v24H96a8,8,0,0,0,0,16h24v63.63a88,88,0,1,1,16,0Z">
+                            </path>
+                        </svg>
+                    </div>
+                </a>
+
+                <a href="#">
+                    <div class="icon">
+                        <svg fill="currentColor" height="24" width="24" viewBox="0 0 256 256">
+                            <path
+                                d="M216,24H40A16,16,0,0,0,24,40V216a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V40A16,16,0,0,0,216,24Zm0,192H40V40H216V216ZM96,112v64a8,8,0,0,1-16,0V112a8,8,0,0,1,16,0Zm88,28v36a8,8,0,0,1-16,0V140a20,20,0,0,0-40,0v36a8,8,0,0,1-16,0V112a8,8,0,0,1,15.79-1.78A36,36,0,0,1,184,140ZM100,84A12,12,0,1,1,88,72,12,12,0,0,1,100,84Z">
+                            </path>
+                        </svg>
+                    </div>
+                </a>
+            </div>
+
+            <p class="footer-copy">© 2025 ZenTrox. All rights reserved.</p>
+
+        </div>
+    </footer>
+
+    <div id="toast" class="toast">Form submitted successfully!</div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
